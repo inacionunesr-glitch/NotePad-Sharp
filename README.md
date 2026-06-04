@@ -1,5 +1,7 @@
 # NotePad-Sharp
 
+Check At The Releases Tab To Get More Recent Versions
+
 V1.0
 
 Basic Edit Sysyem
